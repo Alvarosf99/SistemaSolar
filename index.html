@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema Solar - Three.js</title>
+    <link rel="stylesheet" href="style.css">
+
+    <script type="importmap">
+    {
+        "imports": {
+            "three": "https://unpkg.com/three@0.160.0/build/three.module.js",
+            "three/addons/": "https://unpkg.com/three@0.160.0/examples/jsm/"
+        }
+    }
+    </script>
+</head>
+<body>
+
+    <div id="overlay" class="overlay">
+        <div class="contenedor-ayuda">
+            <h1>Controles del Sistema Solar</h1>
+            <hr>
+            <section>
+                <h3>Desplazamiento de cámara</h3>
+                <p><strong>Eje X:</strong> A - D</p>
+                <p><strong>Eje Y:</strong> W - S</p>
+                <p><strong>Eje Z:</strong> Q - E <span class="nota">(Q: atrás / E: adelante)</span></p>
+            </section>
+            
+            <section>
+                <h3>Rotación de cámara</h3>
+                <p>Click Izquierdo + Movimiento del Ratón</p>
+            </section>
+
+            <section>
+                <h3>Seguimiento de planetas</h3>
+                <p><strong>0:</strong> Sol | <strong>1:</strong> Mercurio | <strong>2:</strong> Venus | <strong>3:</strong> Tierra...</p>
+                <p>(se seguirá el planeta hasta realizar otra acción)</p>
+            </section>
+
+            <div class="footer">Pulsa <strong>H</strong> para ver/ocultar esta ayuda</div>
+        </div>
+    </div>
+
+    <script type="module" src="main.min.js"></script>
+</body>
+</html>
